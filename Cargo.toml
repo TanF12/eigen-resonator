@@ -1,0 +1,18 @@
+[package]
+name = "eigen-resonator"
+version = "1.0.0"
+edition = "2024"
+description = "High-performance, zero-allocation FFT library for embedded Rust."
+license = "MIT"
+repository = "https://github.com/TanF12/eigen-resonator"
+
+[dependencies]
+libm = "0.2"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+debug = false
+strip = true
